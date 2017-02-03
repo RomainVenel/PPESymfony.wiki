@@ -1,6 +1,6 @@
 #GSB
 
-Le laboratoire Galaxy Swiss Bourdin souhaite proposer à ses employées une plateforme web pour la gestion des fiches de frais. Celle-ci comporte deux parties: Visiteur et Comptable.
+Le laboratoire Galaxy Swiss Bourdin souhaite proposer à ses employées une plateforme web pour la gestion des fiches de frais. Celle-ci comporte deux parties: Visiteur et Comptable. Une partie commune aux deux types d'utilisateur est la connexion. Suite à celle-ci les usagers sont redirigés vers leurs parties respectives.
 
 #Visiteur
 
